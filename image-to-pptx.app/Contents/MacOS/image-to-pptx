@@ -1,0 +1,7 @@
+#!/bin/bash
+osascript <<'EOF'
+tell application "Terminal"
+    activate
+    do script "cd /Users/utashimadaisuke/src/image-to-pptx && python3 app.py"
+end tell
+EOF
